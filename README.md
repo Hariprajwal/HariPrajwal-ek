@@ -13,8 +13,6 @@ I build **pip-installable Python libraries and real-world APIs** using astronomy
 
 👉 https://pypi.org/project/sankashti/
 ![PyPI](https://img.shields.io/pypi/v/sankashti)
-![Python](https://img.shields.io/pypi/pyversions/sankashti)
-![License](https://img.shields.io/github/license/yourusername/sankashti)
 
 * Calculates **Sankashti Chaturthi using lunar math**
 * Uses **Moon–Sun angular calculations (Tithi logic)**
